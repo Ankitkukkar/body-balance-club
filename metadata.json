@@ -1,0 +1,6 @@
+{
+  "name": "Body Balance Club",
+  "description": "Premium unisex fitness club in Bathinda, Punjab, offering elite personal training, high-end equipment, and luxury fitness experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
